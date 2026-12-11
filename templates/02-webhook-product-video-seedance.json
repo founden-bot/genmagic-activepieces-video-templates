@@ -1,0 +1,45 @@
+{
+  "name": "Webhook -> Seedance 2.0 Fast Vertical Product Video",
+  "description": "Trigger a vertical 9:16 product ad clip via HTTP webhook with Seedance 2.0 Fast.",
+  "tags": [
+    "ai-video",
+    "genmagic",
+    "automation"
+  ],
+  "pieces": [
+    "@activepieces/piece-webhook",
+    "@genmagic/piece-genmagic"
+  ],
+  "template": {
+    "displayName": "Webhook -> Seedance 2.0 Fast Vertical Product Video",
+    "trigger": {
+      "name": "trigger",
+      "valid": true,
+      "displayName": "catch_webhook",
+      "type": "PIECE_TRIGGER",
+      "settings": {
+        "pieceName": "@activepieces/piece-webhook",
+        "triggerName": "catch_webhook",
+        "input": {}
+      },
+      "nextAction": {
+        "name": "step_1",
+        "type": "PIECE",
+        "valid": true,
+        "displayName": "GenMagic Generate Video",
+        "settings": {
+          "pieceName": "@genmagic/piece-genmagic",
+          "actionName": "generate_video",
+          "input": {
+            "prompt": "{{trigger.prompt}}",
+            "model": "bytedance/seedance-2.0-fast",
+            "aspect_ratio": "9:16",
+            "duration": 5,
+            "resolution": "720p",
+            "generate_audio": true
+          }
+        }
+      }
+    }
+  }
+}
