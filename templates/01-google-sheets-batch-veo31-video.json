@@ -1,0 +1,45 @@
+{
+  "name": "Google Sheets Row -> Veo 3.1 Lite Video Clip",
+  "description": "Generate a 720p video with native audio whenever a new prompt row is added to Google Sheets.",
+  "tags": [
+    "ai-video",
+    "genmagic",
+    "automation"
+  ],
+  "pieces": [
+    "@activepieces/piece-google-sheets",
+    "@genmagic/piece-genmagic"
+  ],
+  "template": {
+    "displayName": "Google Sheets Row -> Veo 3.1 Lite Video Clip",
+    "trigger": {
+      "name": "trigger",
+      "valid": true,
+      "displayName": "new_row",
+      "type": "PIECE_TRIGGER",
+      "settings": {
+        "pieceName": "@activepieces/piece-google-sheets",
+        "triggerName": "new_row",
+        "input": {}
+      },
+      "nextAction": {
+        "name": "step_1",
+        "type": "PIECE",
+        "valid": true,
+        "displayName": "GenMagic Generate Video",
+        "settings": {
+          "pieceName": "@genmagic/piece-genmagic",
+          "actionName": "generate_video",
+          "input": {
+            "prompt": "{{trigger.prompt}}",
+            "model": "google/veo-3.1-lite",
+            "aspect_ratio": "16:9",
+            "duration": 6,
+            "resolution": "720p",
+            "generate_audio": true
+          }
+        }
+      }
+    }
+  }
+}
