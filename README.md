@@ -1,0 +1,35 @@
+# GenMagic Activepieces Video Templates
+
+3 importable **Activepieces** `.json` video automation flow templates built for [`@genmagic/piece-genmagic`](https://www.npmjs.com/package/@genmagic/piece-genmagic).
+
+## Included Templates
+
+1. `templates/01-google-sheets-batch-veo31-video.json` - New Google Sheets row -> `google/veo-3.1-lite` video with native audio.
+2. `templates/02-webhook-product-video-seedance.json` - Webhook trigger -> `bytedance/seedance-2.0-fast` 9:16 product clip.
+3. `templates/03-rss-daily-shorts-grok-video.json` - New RSS item -> `x-ai/grok-imagine-video-1.5-lite` vertical short.
+
+## Setup
+
+1. Install `@genmagic/piece-genmagic` in your Activepieces instance (or use the built-in HTTP piece against `https://genmagic.co/api/v1/videos`).
+2. Get a GenMagic API key at [genmagic.co/get-api-key](https://genmagic.co/get-api-key?utm_source=github&utm_medium=repo&utm_campaign=activepieces-video-templates).
+3. Import any `.json` file from `templates/` in Activepieces Flows -> **Import Flow**.
+
+## Live Served Video Models
+
+| Model ID | Best For | Resolutions | Durations | Native Audio | Starting Price |
+|---|---|---|---|---|---|
+| `google/veo-3.1-lite` | Fast high-volume clips, first+last frame | 720p, 1080p | 4s, 6s, 8s | Yes | $0.045/sec (720p) |
+| `google/veo-3.1-fast` | Crisp 1080p/4K commercial shots | 720p, 1080p, 4K | 4s, 6s, 8s | Yes | $0.12/sec (720p) |
+| `x-ai/grok-imagine-video-1.5-lite` | Ultra-low-cost batch shorts & drafts | 480p, 720p, 1080p | 1s-15s | Yes | $0.03/sec (480p) |
+| `alibaba/happywan` | Consistent characters & up to 45s clips | 480p, 720p, 1080p | 2s-45s | Yes | $0.075/sec (480p) |
+| `bytedance/seedance-2.0-fast` | Dynamic motion & product ads | 480p, 720p | 4s-15s | Yes | $0.081/sec (480p) |
+| `bytedance/seedance-2.5-flash` | Multi-reference consistent characters | 480p, 720p | 4s-30s | Yes | $0.101/sec (480p) |
+| `black-forest-labs/flux-3-1-video` | High-detail 1080p-4K product visuals | 720p, 1080p, 2K, 4K | 5s-20s | Yes | $0.09/sec (720p) |
+| `runway/gen-4.5` | Cinematic camera control | 720p | 2s-10s | No | $0.18/sec (720p) |
+| `minimax/hailuo-2.3` | Stylized character motion | 1080p | 6s, 10s | No | $0.123/sec (1080p) |
+
+
+## Agencies & Creators
+
+- Bulk credit packs ($100-$1,000): [genmagic.co/pricing](https://genmagic.co/pricing?utm_source=github&utm_medium=repo&utm_campaign=activepieces-video-templates)
+- Affiliate program (15% cash first 30 days + 10% credit months 2-12): [genmagic.co/affiliates](https://genmagic.co/affiliates?utm_source=github&utm_medium=repo&utm_campaign=activepieces-video-templates)
