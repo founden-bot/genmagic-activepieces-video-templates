@@ -1,0 +1,45 @@
+{
+  "name": "RSS Item -> Daily Vertical Short Video (Grok Imagine 1.5 Lite)",
+  "description": "Turn every new RSS entry into a 9:16 vertical short clip with native sound.",
+  "tags": [
+    "ai-video",
+    "genmagic",
+    "automation"
+  ],
+  "pieces": [
+    "@activepieces/piece-rss",
+    "@genmagic/piece-genmagic"
+  ],
+  "template": {
+    "displayName": "RSS Item -> Daily Vertical Short Video (Grok Imagine 1.5 Lite)",
+    "trigger": {
+      "name": "trigger",
+      "valid": true,
+      "displayName": "new-item",
+      "type": "PIECE_TRIGGER",
+      "settings": {
+        "pieceName": "@activepieces/piece-rss",
+        "triggerName": "new-item",
+        "input": {}
+      },
+      "nextAction": {
+        "name": "step_1",
+        "type": "PIECE",
+        "valid": true,
+        "displayName": "GenMagic Generate Video",
+        "settings": {
+          "pieceName": "@genmagic/piece-genmagic",
+          "actionName": "generate_video",
+          "input": {
+            "prompt": "{{trigger.prompt}}",
+            "model": "x-ai/grok-imagine-video-1.5-lite",
+            "aspect_ratio": "9:16",
+            "duration": 5,
+            "resolution": "720p",
+            "generate_audio": true
+          }
+        }
+      }
+    }
+  }
+}
