@@ -62,3 +62,8 @@ One non-expiring GenMagic balance ($0.50 free verified starter credit, top-ups f
 - **Music:** [Google Lyria 4 ($0.15/song) & Lyria 3 ($0.12/song, $0.06/30s clip)](https://genmagic.co/pay-as-you-go/lyria)
 - **Platform Guide & Direct Top-Up:** [Developers & API hub](https://genmagic.co/developers) and [all integrations](https://genmagic.co/integrations)
 - **Unified OpenAI-compatible API:** [Pay-as-you-go AI API](https://genmagic.co/pay-as-you-go-ai-api) (`GET https://genmagic.co/api/v1/models`)
+
+
+## Monthly API Plans & Agency Volume Packs
+- **Monthly API Plans (+12% free credit + 12% Auto Top-Up bonus)**: Pro ($18/mo -> $20 credit), Studio ($49/mo -> $55 credit), and Team & Agency ($149/mo -> $167 credit) with 60-day rollover, up to 25 free team seats, and VAT/tax-ID invoices at [genmagic.co/pricing#plans](https://genmagic.co/pricing#plans?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
+- **Agency Volume Credit Packs**: Non-expiring $50, $100, $250, $500, and $1,000 packs on one VAT/tax-ID invoice at [genmagic.co/agencies](https://genmagic.co/agencies?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
