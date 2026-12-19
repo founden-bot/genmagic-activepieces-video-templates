@@ -67,3 +67,17 @@ One non-expiring GenMagic balance ($0.50 free verified starter credit, top-ups f
 ## Monthly API Plans & Agency Volume Packs
 - **Monthly API Plans (+12% free credit + 12% Auto Top-Up bonus)**: Pro ($18/mo -> $20 credit), Studio ($49/mo -> $55 credit), and Team & Agency ($149/mo -> $167 credit) with 60-day rollover, up to 25 free team seats, and VAT/tax-ID invoices at [genmagic.co/pricing#plans](https://genmagic.co/pricing#plans?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
 - **Agency Volume Credit Packs**: Non-expiring $50, $100, $250, $500, and $1,000 packs on one VAT/tax-ID invoice at [genmagic.co/agencies](https://genmagic.co/agencies?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
+
+## Plans & Agency/Team Billing
+
+Every model runs on one balance (pay-as-you-go top-ups from $5 that never expire, or Monthly & Annual API/Studio plans):
+
+| Plan | Monthly | Annual (2 months free, 12 months upfront) | Perks |
+| --- | --- | --- | --- |
+| **Pro** | $18/mo ($20 credit) | $180/yr ($216 upfront credit) | +12% Auto Top-Up refills, VAT/tax-ID invoices |
+| **Studio** | $49/mo ($55 credit) | **$490/yr ($588 upfront credit)** | Zero monthly reset on annual pool, up to 25 free team seats |
+| **Team & Agency** | $149/mo ($167 credit) | **$1,490/yr ($1,788 upfront credit)** | Zero monthly reset on annual pool, up to 25 free team seats, white-label API |
+
+- **Agencies & production studios:** [genmagic.co/agencies](https://genmagic.co/agencies)
+- **White-label AI video & image API (unbranded outputs, `X-Cost-Cents` per-call headers):** [genmagic.co/white-label-ai-video-api](https://genmagic.co/white-label-ai-video-api)
+- **Claude & Gemini Agent SDKs:** `npm install claude-agent-sdk-genmagic google-adk-genmagic` / `pip install google-adk-genmagic`
