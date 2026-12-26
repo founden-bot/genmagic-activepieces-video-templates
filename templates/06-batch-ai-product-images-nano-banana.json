@@ -1,0 +1,31 @@
+{
+  "name": "Batch AI Ecommerce Product Images on Nano Banana 2.1 (GenMagic)",
+  "description": "Generates 1-12 (PAYG) or up to 100 (Monthly Plan) studio product images in one batch with dry-run quote and hard max_total_cents spend guard.",
+  "version": "2.0.0",
+  "steps": [
+    {
+      "name": "trigger_webhook",
+      "type": "WEBHOOK",
+      "description": "Receive product SKU prompts array."
+    },
+    {
+      "name": "create_image_batch",
+      "type": "HTTP_REQUEST",
+      "method": "POST",
+      "url": "https://genmagic.co/api/v1/batches",
+      "headers": {
+        "Authorization": "Bearer {{connections.genmagic_api_key}}",
+        "Content-Type": "application/json",
+        "X-GenMagic-Client": "activepieces/2.0.0"
+      },
+      "body": {
+        "type": "image",
+        "model": "{{trigger.body.model || 'google/gemini-nano-banana-2.1'}}",
+        "aspect_ratio": "{{trigger.body.aspect_ratio || '4:5'}}",
+        "max_total_cents": "{{trigger.body.max_total_cents || 200}}",
+        "webhook_url": "{{trigger.body.webhook_url}}",
+        "items": "{{trigger.body.items}}"
+      }
+    }
+  ]
+}
