@@ -1,0 +1,52 @@
+{
+  "name": "Batch AI Product Videos with Dry-Run Estimate & Spend Cap (GenMagic)",
+  "description": "Accepts a list of product prompts (CSV/Sheets/Webhook), quotes total cost via POST /api/v1/batches (estimate_only=true), then submits a spend-capped Batch Video job on bytedance/seedance-2.6-flash or google/veo-3.1-lite (1-12 PAYG, up to 100 items on Monthly Plans).",
+  "version": "2.0.0",
+  "steps": [
+    {
+      "name": "trigger_webhook",
+      "type": "WEBHOOK",
+      "description": "Receive JSON payload with items[] (prompt + custom_id), model, aspect_ratio, duration, and max_total_cents."
+    },
+    {
+      "name": "estimate_batch_cost",
+      "type": "HTTP_REQUEST",
+      "method": "POST",
+      "url": "https://genmagic.co/api/v1/batches",
+      "headers": {
+        "Authorization": "Bearer {{connections.genmagic_api_key}}",
+        "Content-Type": "application/json",
+        "X-GenMagic-Client": "activepieces/2.0.0"
+      },
+      "body": {
+        "type": "video",
+        "model": "{{trigger.body.model || 'bytedance/seedance-2.6-flash'}}",
+        "aspect_ratio": "{{trigger.body.aspect_ratio || '9:16'}}",
+        "duration": 5,
+        "estimate_only": true,
+        "items": "{{trigger.body.items}}"
+      }
+    },
+    {
+      "name": "create_spend_capped_batch",
+      "type": "HTTP_REQUEST",
+      "method": "POST",
+      "url": "https://genmagic.co/api/v1/batches",
+      "headers": {
+        "Authorization": "Bearer {{connections.genmagic_api_key}}",
+        "Content-Type": "application/json",
+        "X-GenMagic-Client": "activepieces/2.0.0"
+      },
+      "body": {
+        "type": "video",
+        "model": "{{trigger.body.model || 'bytedance/seedance-2.6-flash'}}",
+        "name": "{{trigger.body.name || 'Activepieces Video Batch'}}",
+        "aspect_ratio": "{{trigger.body.aspect_ratio || '9:16'}}",
+        "duration": 5,
+        "max_total_cents": "{{trigger.body.max_total_cents || 300}}",
+        "webhook_url": "{{trigger.body.webhook_url}}",
+        "items": "{{trigger.body.items}}"
+      }
+    }
+  ]
+}
