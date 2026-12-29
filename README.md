@@ -54,7 +54,7 @@ Get your instant `$0.50` starter API key at [genmagic.co/get-api-key](https://ge
 
 ## Live Pay-As-You-Go Pricing (Dec 2026, No Subscription)
 
-One non-expiring GenMagic balance ($0.50 free verified starter credit, top-ups from $5, $0 billed on failed renders) powers every workflow:
+One GenMagic balance, with top-up credit valid for 12 months ($0.50 free verified starter credit, top-ups from $5, $0 billed on failed renders) powers every workflow:
 
 - **Video:** [from $0.037/clip](https://genmagic.co/pay-as-you-go-ai-video-generator) (Veo 3.1, Seedance 2.0 & 2.5, Wan 3.0, HappyWan, Grok Imagine, Runway Gen-4.5; [per-second table](https://genmagic.co/video-api-pricing))
 - **Images:** [from $0.01/image](https://genmagic.co/pay-as-you-go-ai-image-generator) (Nano Banana 3, GPT Image 2.6 Sunburst, FLUX 3, Seedream 5)
@@ -66,11 +66,11 @@ One non-expiring GenMagic balance ($0.50 free verified starter credit, top-ups f
 
 ## Monthly API Plans & Agency Volume Packs
 - **Monthly API Plans (+12% free credit + 12% Auto Top-Up bonus)**: Pro ($18/mo -> $20 credit), Studio ($49/mo -> $55 credit), and Team & Agency ($149/mo -> $167 credit) with 60-day rollover, up to 25 free team seats, and VAT/tax-ID invoices at [genmagic.co/pricing#plans](https://genmagic.co/pricing#plans?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
-- **Agency Volume Credit Packs**: Non-expiring $50, $100, $250, $500, and $1,000 packs on one VAT/tax-ID invoice at [genmagic.co/agencies](https://genmagic.co/agencies?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
+- **Agency Volume Credit Packs**: $50, $100, $250, $500, and $1,000 packs, valid for 12 months, on one VAT/tax-ID invoice at [genmagic.co/agencies](https://genmagic.co/agencies?utm_source=github&utm_medium=repo&utm_campaign=genmagic-activepieces-video-templates).
 
 ## Plans & Agency/Team Billing
 
-Every model runs on one balance (pay-as-you-go top-ups from $5 that never expire, or Monthly & Annual API/Studio plans):
+Every model runs on one balance (pay-as-you-go top-ups from $5, valid for 12 months, or Monthly & Annual API/Studio plans):
 
 | Plan | Monthly | Annual (2 months free, 12 months upfront) | Perks |
 | --- | --- | --- | --- |

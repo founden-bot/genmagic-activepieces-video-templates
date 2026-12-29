@@ -1,6 +1,6 @@
 # Automate Google Lyria 3 Pay-Per-Song Music in Activepieces & Webhooks
 
-Generate royalty-free background music tracks inside automated pipelines with **Google Lyria 3 Clip ($0.06/30s)** and **Google Lyria 3 Pro ($0.12/full song)** using one pay-as-you-go balance ($5 minimum top-up, never expires, no Suno/Udio monthly subscription).
+Generate royalty-free background music tracks inside automated pipelines with **Google Lyria 3 Clip ($0.06/30s)** and **Google Lyria 3 Pro ($0.12/full song)** using one pay-as-you-go balance ($5 minimum top-up, valid for 12 months, no Suno/Udio monthly subscription).
 
 ## HTTP Request Step
 
